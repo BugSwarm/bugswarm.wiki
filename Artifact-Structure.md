@@ -67,7 +67,7 @@ Each artifact is associated with a subset of the following attributes. The attri
 | `image_tag`                                    | `string`    | The tag identifying the Docker image associated with this artifact. |
 | `is_error_pass`                                | `bool`      | Whether the artifact contains an error-pass pair (rather than a fail-pass pair). |
 | `lang`                                         | `string`    | The language of the build, as indicated by a project's travis.yml file. |
-| `match`                                        | `integer`   | The match type for the pair as defined in [Match Types](https://github.com/BugSwarm/reproducer/wiki/Match-Types). Only valid if `reproduced` is `true`. |
+| `match`                                        | `integer`   | The match type for the pair. Only valid if `reproduced` is `true`. |
 | `merged_at`                                    | `timestamp` | The time when the pull request associated with the pair was merged. Only valid on pairs from pull requests. |
 | `pr_num`                                       | `integer`   | The number uniquely identifying the pull request within this project. Only valid on pairs from pull requests. |
 | `repo`                                         | `string`    | The repository slug that identifies a project on GitHub. |
